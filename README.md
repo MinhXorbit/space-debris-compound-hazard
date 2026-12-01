@@ -3,7 +3,7 @@
 **Compound orbital hazard analysis: ionizing radiation + space debris Pareto optimization for commercial human spaceflight.**
 
 Companion code for:
-> Nguyen, M. (2026). *Space Debris Risk in an Era of Commercial Human Spaceflight: Catalog Incompleteness, Ground-Loop Latency, and the Imperative for Autonomous Onboard Detection.* Unpublished manuscript.
+> Nguyen, M. (2025). *Space Debris Risk in an Era of Commercial Human Spaceflight: Catalog Incompleteness, Ground-Loop Latency, and the Imperative for Autonomous Onboard Detection.* Unpublished manuscript.
 
 ---
 
@@ -118,7 +118,7 @@ H(α) = α · D_norm + (1 − α) · F_norm, where both hazards are normalized t
              Catalog Incompleteness, Ground-Loop Latency, and the Imperative
              for Autonomous Onboard Detection},
   author  = {Nguyen, Minh},
-  year    = {2026},
+  year    = {2025},
   note    = {Unpublished manuscript}
 }
 ```
